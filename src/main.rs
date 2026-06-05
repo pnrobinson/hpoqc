@@ -148,6 +148,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             ));
             }
         }
+        /* 
         if let Some(consider_ids) = consider.get(dep_iri) {
             for consider_id in consider_ids {
                 let consider_iri = obo_id_to_iri(consider_id);
@@ -162,7 +163,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     ));
                 }
             }
-        }
+        }*/
     }
 
     // 3. Report
